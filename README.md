@@ -134,6 +134,25 @@ streamlit run app.py
 - Interactive Application Development
 - Python Programming
 
+
+## 📸 Project Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Key Findings
+![Key Findings](screenshots/key-findings.png)
+
+### 3. Agents Completed
+![Agents Completed](screenshots/agents-completed.png)
+
+### 4. Conclusion and Sources
+![Conclusion and Sources](screenshots/conclusion-sources.png)
+
+### 5. Final Research Report
+![Final Report](screenshots/final-report.png)
+
+
 ## 🔮 Future Improvements
 
 - Source citation and reference verification.
