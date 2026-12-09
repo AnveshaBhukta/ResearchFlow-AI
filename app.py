@@ -504,9 +504,12 @@ with left_column:
     suggestion_cols = st.columns(3)
     for col, suggestion in zip(suggestion_cols, suggestions):
         with col:
-            if st.button(suggestion, key=f"suggestion_{suggestion}", use_container_width=True):
-                st.session_state.topic_input = suggestion
-                st.rerun()
+            st.button(
+                suggestion,
+                key=f"suggestion_{suggestion}",
+                use_container_width=True,
+                on_click=lambda value=suggestion: st.session_state.update({"topic_input": value}),
+            )
 
 with right_column:
     st.markdown('<div class="pipeline-title">Pipeline</div>', unsafe_allow_html=True)
