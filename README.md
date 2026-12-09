@@ -165,7 +165,7 @@ streamlit run app.py
 
 **Anvesha Bhukta**
 
-B.Tech – Computer Science Engineering (Data Science)
+B.Tech Graduate – Computer Science Engineering (Data Science)
 
 [GitHub](https://github.com/AnveshaBhukta)
 
